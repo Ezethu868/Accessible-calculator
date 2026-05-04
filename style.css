@@ -1,0 +1,48 @@
+/*body*/
+body{
+    font-family: Arial,sans-serif;
+    padding:0%;
+    margin: 0%;
+    background-color: #082533;
+    color:black;
+}
+/* Container layout */
+.container {
+display: grid;
+gap: 10px;
+max-width: 400px;
+margin: auto;
+background-color: white;
+padding: 20px;
+border-radius: 5px;
+}
+/*h1*/
+h1{
+    text-align: center;
+}
+/*label*/
+label{
+    font-weight: 50px;
+}
+/*input*/
+label{
+    padding: 20px;
+}
+/*button*/
+button{
+    padding: 15px;
+    background-color: deeppink;
+    color: white;
+    cursor: pointer;
+}
+/*button hover*/
+button:hover{
+    background-color: #B35A8A;
+    padding: 30px;
+}
+/*output*/
+#output{
+    background-color: #6D4079;
+    padding:20px;
+    color: white;
+}
